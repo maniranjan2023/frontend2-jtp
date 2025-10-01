@@ -1121,7 +1121,7 @@ export default function JobTablePage() {
       console.log("API Request Params:", params); // Debug log
 
       // const res = await axios.get("http://localhost:8000/api/jobs/", { params });
-      const res = await axios.get("https://backend-jtp-1.onrender.com/api/jobs/", { params });
+      const res = await axios.get("https://backend2-jtp-1.onrender.com/api/jobs/", { params });
       
       setJobs(res.data.results || []);
       setTotal(res.data.total || 0);
